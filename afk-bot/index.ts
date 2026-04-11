@@ -1,9 +1,9 @@
 import mineflayer from "mineflayer";
 import express from "express";
 
-const HOST = "5.9.41.143";
-const PORT = 25732;
-const BOT_USERNAME = "AFKBot";
+const HOST = "imposter.aternos.me";
+const PORT = 54988;
+const BOT_USERNAME = "AFK";
 const RECONNECT_DELAY_MS = 5000;
 
 const app = express();
